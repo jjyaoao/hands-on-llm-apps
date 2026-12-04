@@ -4,6 +4,8 @@
 
 **[期末综合实践：查看作业说明、阅读材料和报告模板](final-project/)**。可提前准备，完成后按学习通通知提交。
 
+**[12 月 4 日直播课回顾（PDF，52 页）](10%20%E5%85%A8%E8%AF%BE%E5%9B%9E%E9%A1%BE%E4%B8%8E%E9%97%AE%E9%A2%98%E5%A4%8D%E7%9B%98/%E8%AF%BE%E4%BB%B6/20261204_%E7%9B%B4%E6%92%AD%E8%AF%BE%E5%9B%9E%E9%A1%BE.pdf)**：核心概念串讲、期末项目讲解与作业答疑。
+
 | 节次 | 学习说明 | 课件 | 实践 Notebook |
 | --- | --- | --- | --- |
 | 00 | [课程导学](00%20%E8%AF%BE%E7%A8%8B%E5%AF%BC%E5%AD%A6/%E5%AD%A6%E4%B9%A0%E8%AF%B4%E6%98%8E.md) | [PDF](00%20%E8%AF%BE%E7%A8%8B%E5%AF%BC%E5%AD%A6/%E8%AF%BE%E4%BB%B6/L00-%E8%AF%BE%E7%A8%8B%E5%AF%BC%E5%AD%A6.pdf) | — |
